@@ -1,0 +1,16 @@
+HTTP/1.1 400 Bad Request
+Date: Sat, 19 Dec 2026 14:58:58 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 134
+Connection: keep-alive
+vary: Origin
+access-control-allow-origin: https://railway.com
+access-control-allow-credentials: true
+access-control-expose-headers: RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset,Retry-After
+ratelimit-policy: "default";q=1000;w=3600
+via: 1.1 google
+cf-cache-status: DYNAMIC
+Server: cloudflare
+CF-RAY: a6c744bd7e70468a-DFW
+
+{"message":"Expected property name or '}' in JSON at position 1 (line 1 column 2)","requestId":"4f160d06-aaaf-44fb-9dff-d7be9a80c788"}
